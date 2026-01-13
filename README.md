@@ -1,38 +1,51 @@
-##📊 Risk-Adjusted Stock Ranking System
+📊 Risk-Adjusted Stock Ranking System
 
 A Python-based financial analytics project that ranks stocks based on risk-adjusted performance, rather than raw returns.
 The system evaluates how efficiently a stock generates returns relative to the risk taken, similar to how professional funds assess assets.
 
-##🚀 Project Motivation
+🚀 Project Motivation
 
 Most beginner stock analyses focus only on:
+
 Price increase
+
 Total returns
+
 This is misleading.
+
 A stock that gives high returns with very high risk may be worse than a stock with moderate returns and low risk.
 
-##👉 This project answers:
+👉 This project answers:
 
 Which stocks offer better returns per unit of risk?
+
 Which stocks are stable performers?
+
 Which stocks are high-risk traps?
+
 🧠 What This Project Does
+
 Fetches historical stock price data
+
 Computes return and risk metrics
+
 Normalizes metrics for fair comparison
+
 Creates a risk-adjusted ranking score
+
 Visualizes performance and risk patterns
 
-##🧮 Key Financial Metrics Used
+🧮 Key Financial Metrics Used
 Category	Metrics
 Returns	Daily Returns, Cumulative Returns
 Risk	Volatility, Maximum Drawdown
 Ratios	Sharpe Ratio
 Scoring	Composite Risk-Adjusted Score
 
-##Ranking Formula (conceptual):
+Ranking Formula (conceptual):
 
 Score = Sharpe Ratio − Volatility − |Max Drawdown|
+
 
 All metrics are scaled before scoring to ensure fair comparison.
 
@@ -52,24 +65,33 @@ Risk-Adjusted-Stock-Ranking/
 ├── requirements.txt
 └── README.md
 
-##📊 Visualizations Included
+📊 Visualizations Included
 
 Risk-adjusted stock ranking bar chart
+
 Sharpe ratio comparison
+
 Maximum drawdown comparison
+
 Correlation heatmap of returns
+
 Cumulative returns over time
 
-##⚙️ Tech Stack
+⚙️ Tech Stack
 
 Python
+
 Pandas, NumPy
+
 yFinance
+
 Matplotlib
+
 Scikit-learn
+
 Streamlit (optional dashboard)
 
-##▶️ How to Run the Project
+▶️ How to Run the Project
 1️⃣ Create Virtual Environment
 python -m venv venv
 
@@ -91,7 +113,7 @@ python visuals/ranking_plot.py
 (Optional) Run Dashboard
 streamlit run app.py
 
-##🧩 Future Enhancements
+🧩 Future Enhancements
 
 Stock clustering using unsupervised ML (K-Means)
 
@@ -105,12 +127,12 @@ Web-based dashboard deployment
 
 The ml/ folder is intentionally included for future machine-learning extensions.
 
-##📌 Disclaimer
+📌 Disclaimer
 
 This project is for educational and analytical purposes only.
 It does not constitute financial or investment advice.
 
-##👤 Author
+👤 Author
 
 Atul
 Aspiring Data Analyst | Finance & Risk Analytics
